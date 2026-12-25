@@ -1,0 +1,71 @@
+#root {
+  width: 100%;
+  text-align: center;
+}
+
+.container {
+  display: block;
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+  text-align: center;
+}
+
+.hint {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hint__button {
+  height: 42px;
+  margin-left: calc(100% - 500px);
+}
+
+.hint__dropdown {
+  position: absolute;
+  padding: 18px;
+  box-shadow: 1px 1px 4px 0 black;
+  top: 4vh;
+  top: 4dvh;
+  left: calc(100% - 200px);
+  left: calc(100% - 200px);
+  background-color: white;
+  color: black;
+}
+
+.hint__dropdown p {
+  width: fit-content;
+  font-size: 15px;
+}
+
+p {
+  font-size: 30px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+@media screen and (max-width: 496px) {
+  .hint__dropdown {
+    transform: translateX(20px);
+  }
+
+  .hint__dropdown p {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 370px) {
+  .authenticator_title {
+    font-size: 13.5vw;
+    font-size: 13.5dvw;
+  }
+
+  .authenticator_input {
+    width: 70%;
+    padding: 0;
+    margin: 0;
+  }
+}
