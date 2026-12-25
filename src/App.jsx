@@ -112,7 +112,9 @@ function App() {
               onChange={(event) => setPassword(event.target.value)}
               className="authenticator_input"
             />
-            <button onClick={signUp}>Sign up</button>
+            {!hintEmail && !hintPassword && (
+              <button onClick={signUp}>Sign up</button>
+            )}
             <button onClick={signIn}>Sign In</button>
           </>
         )}

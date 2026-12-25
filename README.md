@@ -16,6 +16,7 @@ This project was completed as guided coursework in Front End Now (FEN), taught b
 ## My additions
 
 - **Optional demo hint:** The sign-in page can show a "Hint" button with demo credentials. The email and password come from environment variables, and if either one is missing, the button is not displayed. The same code can therefore run with or without a public demo account.
+- **Demo-only mode:** When demo credentials are set, the "Sign Up" button is hidden, and new accounts are blocked in Firebase.
 - **Cleared sign-in form:** Signing out empties the email and password fields, so the next person to use the page does not see the previous user's details.
 
 ## Built with
